@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Diaa Laib</h1>
 
 <p align="center">
-  <strong>Web Designer | UX/UI Specialist</strong><br>
+  <strong>Web Developer | UX/UI Specialist</strong><br>
   Transforming ideas into Figma prototypes with a focus on Inclusive & Accessible Design.
 </p>
 
