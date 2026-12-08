@@ -5,10 +5,6 @@
   Building responsive, user-friendly and accessible web applications.
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=diaa-laib&theme=flat&column=7" alt="diaa-laib trophies" />
-</p>
-
 <hr>
 
 ### 👨‍💻 About Me
