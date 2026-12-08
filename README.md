@@ -26,19 +26,6 @@
 
 <hr>
 
-### 🚀 Featured Projects
-
-**🦷 Dental Clinic Management Platform** (graduation project, team of 3)
-A web platform for managing a dental clinic, with an AI module that assesses the state of a tooth.
-My part: back-end and some front-end interfaces.
-`HTML` `CSS` `JavaScript` `Node.js` `PostgreSQL`
-
-**🤟 Sign Language Detector**
-A tool built to support inclusion.
-`Python`
-
-<hr>
-
 ### 🛠️ Tech Stack
 
 **Front-End**
@@ -58,6 +45,19 @@ A tool built to support inclusion.
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub" />
 </p>
+
+<hr>
+
+### 🚀 Featured Projects
+
+**🦷 Dental Clinic Management Platform** (graduation project, team of 3)
+A web platform for managing a dental clinic, with an AI module that assesses the state of a tooth.
+My part: back-end and some front-end interfaces.
+`HTML` `CSS` `JavaScript` `Node.js` `PostgreSQL`
+
+**🤟 Sign Language Detector**
+A tool built to support inclusion.
+`Python`
 
 <hr>
 
