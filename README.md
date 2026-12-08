@@ -16,6 +16,8 @@
 - <img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/dz.svg" width="20"> Web Developer based in **Algeria**
 - 💻 Working on **Front-End & Back-End Development**
 - ♿ Interested in **Web Accessibility**
+- 🎓 Master's student in ICT (STIC) at Université 8 Mai 1945 Guelma
+- 🔍 Open to internship opportunities
 - 🚀 Building tools for inclusion, like my **Sign Language Detector** project
 - 💬 Ask me about **JavaScript, React, Node.js and Python**
 
