@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Diaa Laib</h1>
 
 <p align="center">
-  <strong>Web Developer | UX/UI Specialist</strong><br>
-  Transforming ideas into Figma prototypes with a focus on Inclusive & Accessible Design.
+  <strong>Web Developer</strong><br>
+  Building responsive, user-friendly and accessible web applications.
 </p>
 
 <p align="center">
@@ -13,11 +13,11 @@
 
 ### 👨‍💻 About Me
 
-- <img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/dz.svg" width="20"> Web Designer based in **Algeria**
-- 🎨 Specialized in **UX/UI Design & Prototyping**
-- 🧠 Focused on **Inclusive Design** and **User-Centered Experiences**
+- <img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/dz.svg" width="20"> Web Developer based in **Algeria**
+- 💻 Working on **Front-End & Back-End Development**
+- ♿ Interested in **Web Accessibility**
 - 🚀 Building tools for inclusion, like my **Sign Language Detector** project
-- 💬 Ask me about **Figma, Python, and Web Accessibility**
+- 💬 Ask me about **JavaScript, React, Node.js and Python**
 
 **📫 Contact:**
 [laibdiaa@gmail.com](mailto:laibdiaa@gmail.com)
@@ -26,8 +26,22 @@
 
 ### 🛠️ Tech Stack
 
+**Front-End**
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,xd,ps,ai,python,js,react,html,css,nodejs,mysql,postgres,c,java,git,android" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript, React" />
+</p>
+
+**Back-End & Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,python,mysql,postgres" alt="Node.js, Python, MySQL, PostgreSQL" />
+</p>
+
+**Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub" />
 </p>
 
 <hr>
@@ -45,5 +59,5 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=diaa-laib&theme=dark&hide_border=false" alt="diaa-laib streak" />
+  <img src="https://streak-stats.demolab.com/?user=diaa-laib&theme=dark&hide_border=false" alt="diaa-laib streak" />
 </p>
