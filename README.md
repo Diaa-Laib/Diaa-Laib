@@ -69,6 +69,7 @@ A tool built to support inclusion.
 
 ### 📊 GitHub Stats
 
-<p align="center">
+/*<p align="center">
   <img src="https://streak-stats.demolab.com/?user=diaa-laib&theme=dark&hide_border=false" alt="diaa-laib streak" />
 </p>
+*/
