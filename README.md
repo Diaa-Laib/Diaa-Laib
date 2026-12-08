@@ -21,6 +21,8 @@
 - 🚀 Building tools for inclusion, like my **Sign Language Detector** project
 - 💬 Ask me about **JavaScript, React, Node.js and Python**
 
+<hr>
+
 ### 🚀 Featured Projects
 
 **🦷 Dental Clinic Management Platform** (graduation project, team of 3)
