@@ -49,7 +49,7 @@
 ### 🌐 Connect With Me
 
 <p align="center">
-<a href="https://instagram.com/diaa.la" target="blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="diaa.la" /></a>
+<a href="https://instagram.com/diaa_laib" target="blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="diaa.la" /></a>
 <a href="mailto:laibdiaa@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://linkedin.com/in/diaa-laib" target="blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" alt="diaa-laib" /></a>
 </p>
