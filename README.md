@@ -21,6 +21,17 @@
 - 🚀 Building tools for inclusion, like my **Sign Language Detector** project
 - 💬 Ask me about **JavaScript, React, Node.js and Python**
 
+### 🚀 Featured Projects
+
+**🦷 Dental Clinic Management Platform** (graduation project, team of 3)
+A web platform for managing a dental clinic, with an AI module that assesses the state of a tooth.
+My part: back-end and some front-end interfaces.
+`HTML` `CSS` `JavaScript` `Node.js` `PostgreSQL`
+
+**🤟 Sign Language Detector**
+A tool built to support inclusion.
+`Python`
+
 **📫 Contact:**
 [laibdiaa@gmail.com](mailto:laibdiaa@gmail.com)
 
